@@ -3,9 +3,9 @@
 # Hello There 👋, I'm Agha
 self-taught(maybe), Got a new things every moment & every day
 
-<!-- <div align="center">
+<div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Gha211th&theme=darkhub&no-frame=true&margin-w=10" alt="GitHub Trophies"/>
-</div> -->
+</div>
 
 ---
 
