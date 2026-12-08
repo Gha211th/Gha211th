@@ -11,13 +11,16 @@ self-taught(maybe), Got a new things every moment & every day
 
 ---
 
+<!--
 I've been programming since i was a kid(13), here are some of what i made :)
 
 ## My Own Mini Project🛠️
 - [(🖥️211 Shell)](https://github.com/Gha211th/211-Shell), a simple mini shell that created with using python, OSlib, Shlexlib, etc.
 - [(🔨PyGen)](https://github.com/Gha211th/PyGen), Python code-generator(basic), build an example of code using, Jsonlib, relib, OSlib
 - [(⛅WeathTUI)](https://github.com/Gha211th/WeathTUI), A simple weather app based on TUI (Terminal User Interface), build with curses, request (for call API)
+-->
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=haidirwf&theme=0)](https://git-wrapped.com/profiles/Gha211th)
 
 ---
 
