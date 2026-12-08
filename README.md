@@ -20,10 +20,10 @@ I've been programming since i was a kid(13), here are some of what i made :)
 - [(⛅WeathTUI)](https://github.com/Gha211th/WeathTUI), A simple weather app based on TUI (Terminal User Interface), build with curses, request (for call API)
 -->
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=haidirwf&theme=0)](https://git-wrapped.com/profiles/Gha211th)
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Gha211th&theme=0)](https://git-wrapped.com/profiles/Gha211th)
 
 ---
-
+<!--
 <div align="center">
   <img 
     src="https://github-readme-stats.vercel.app/api/top-langs?username=Gha211th&layout=compact&theme=dark&hide_border=true" 
@@ -34,6 +34,7 @@ I've been programming since i was a kid(13), here are some of what i made :)
     width="45%" 
   />
 </div>
+-->
 
 
 
